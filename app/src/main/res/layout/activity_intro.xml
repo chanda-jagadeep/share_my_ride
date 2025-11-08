@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:padding="24dp"
+    tools:context=".IntroActivity">
+
+    <ImageView
+        android:id="@+id/intro_illustration"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:src="@drawable/bike_rider" />
+
+    <TextView
+        android:id="@+id/welcome_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/intro_illustration"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"
+        android:text="Welcome to share my ride"
+        android:textColor="@color/app_dark_text"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/welcome_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/welcome_title"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:text="Find, unlock, and ride—your smart\ncommute starts here."
+        android:textColor="@color/app_light_text"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/button_signin"
+        style="@style/AppTheme.Button"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_above="@id/button_create_account"
+        android:layout_marginBottom="16dp"
+        android:text="Signin" />
+
+    <Button
+        android:id="@+id/button_create_account"
+        style="@style/AppTheme.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="20dp"
+        android:text="Create an account" />
+
+</RelativeLayout>

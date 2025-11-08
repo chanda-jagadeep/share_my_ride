@@ -1,0 +1,470 @@
+[
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_bike.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_bike.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_content_home.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/content_home.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_list_item_faq.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/list_item_faq.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_red_dot.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/red_dot.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_drag_handle_background.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/drag_handle_background.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_bottom_sheet_background.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/bottom_sheet_background.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_home_screen.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_home_screen.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_nav_item_selector.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/nav_item_selector.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_dialog_reset_password.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/dialog_reset_password.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/anim_blink_animation.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/anim/blink_animation.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_settings.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_payment_option_background_yellow.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/payment_option_background_yellow.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_menu.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_menu.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_history.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_faq.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_faq.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_contact_info.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_contact_info.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_edit.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_start_point.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_start_point.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/anim_slide_up.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/anim/slide_up.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_bottom_sheet_payment_options.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/bottom_sheet_payment_options.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_placeholder.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_placeholder.xml"
+    },
+    {
+        "merged": "com.example.sharemyride.app-merged_res-47:/layout_activity_rating.xml.flat",
+        "source": "com.example.sharemyride.app-main-49:/layout/activity_rating.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_settings.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_my_location.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_my_location.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_start_marker.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_start_marker.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_list_item_past_ride.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/list_item_past_ride.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/menu_drawer_menu.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/menu/drawer_menu.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_list_item_ride_option.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/list_item_ride_option.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/color_switch_thumb_selector.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/color/switch_thumb_selector.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_help.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_help.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_destination_point.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_destination_point.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/xml_backup_rules.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_card_background.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/card_background.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_edit_profile.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_edit_profile.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_home.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_list_item_upi_app.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/list_item_upi_app.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_location_pin.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_location_pin.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_sos.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_sos.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_security.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_security.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_star.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_star.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_list_item_offer.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/list_item_offer.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_saved_locations.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_saved_locations.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_car.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_car.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_profile.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_login.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_main.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_custom_autocomplete_item.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/custom_autocomplete_item.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_add.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_edit_text_background_dark.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/edit_text_background_dark.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_button_social_background.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/button_social_background.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_phone.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_phone.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_payment_history.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_payment_history.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_eye.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_eye.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/anim_splash_animation.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/anim/splash_animation.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_promo_code.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_promo_code.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_arrow_forward.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_arrow_forward.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_nav_item_background.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/nav_item_background.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_password_eye_selector.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/password_eye_selector.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_email.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_email.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_notifications.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_notifications.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_bike_rider.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/bike_rider.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_car_marker_yellow.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_car_marker_yellow.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/color_nav_item_colors.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/color/nav_item_colors.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_webview.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_webview.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_edit_text_background_light.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/edit_text_background_light.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_ride_options.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_ride_options.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_payment.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_payment.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_calendar.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_suv.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_suv.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_offers.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_offers.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_payment_option_background_grey.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/payment_option_background_grey.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_intro.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_intro.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_profile_placeholder.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_profile_placeholder.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_google_logo.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_google_logo.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_register.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_register.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_support.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_support.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_phonepe.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_phonepe.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_rating.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_rating.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_cash.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_cash.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_scooter_illustration.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_scooter_illustration.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_green_dot.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/green_dot.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_ride_history.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_ride_history.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_gpay.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_gpay.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_contact.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_contact.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_bottom_sheet_upi_apps.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/bottom_sheet_upi_apps.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_upi.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_upi.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ride_icon_background.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ride_icon_background.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_upload.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_upload.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_ride_confirmation.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_ride_confirmation.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_faq.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_faq.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/xml_data_extraction_rules.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_car_marker.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_car_marker.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_credit_card.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_credit_card.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_otp_box_background.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/otp_box_background.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_eye_off.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_eye_off.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_logout.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_logout.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_otp_verification.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_otp_verification.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/color_switch_track_selector.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/color/switch_track_selector.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_work.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_work.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_nav_header.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/nav_header.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_payments.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_payments.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/layout_activity_live_ride.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/layout/activity_live_ride.xml"
+    },
+    {
+        "merged": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-merged_res-47:/drawable_ic_message.xml.flat",
+        "source": "/Users/s28/.gradle/daemon/8.6/com.example.sharemyride.app-main-49:/drawable/ic_message.xml"
+    }
+]

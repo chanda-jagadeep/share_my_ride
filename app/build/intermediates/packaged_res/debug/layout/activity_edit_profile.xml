@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray_background"
+    tools:context=".EditProfileActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white">
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                app:navigationIcon="?attr/homeAsUpIndicator"
+                app:navigationIconTint="@color/app_dark_text"
+                app:title="Edit Profile"
+                app:titleTextColor="@color/app_dark_text" />
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:paddingVertical="24dp"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/profile_image_view"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_centerHorizontal="true"
+                android:scaleType="centerCrop"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:src="@drawable/ic_profile_placeholder"
+                android:contentDescription="@string/profile_picture_desc" />
+
+            <ImageView
+                android:id="@+id/upload_image_button"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_alignEnd="@id/profile_image_view"
+                android:layout_alignBottom="@id/profile_image_view"
+                android:layout_marginEnd="-12dp"
+                android:layout_marginBottom="-12dp"
+                android:background="@drawable/card_background"
+                android:elevation="4dp"
+                android:padding="10dp"
+                android:src="@drawable/ic_upload"
+                app:tint="@color/app_dark_text"
+                android:contentDescription="@string/upload_image_button_desc"/>
+
+            <TextView
+                android:id="@+id/name_text_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/profile_image_view"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="16dp"
+                android:textColor="@color/app_dark_text"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                tools:text="Karthik Reddy" />
+
+            <TextView
+                android:id="@+id/email_text_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/name_text_view"
+                android:layout_centerHorizontal="true"
+                android:textColor="@color/app_light_text"
+                android:textSize="16sp"
+                tools:text="demo@paruluniversity.ac.in" />
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_background"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Personal Information"
+                android:textColor="@color/app_dark_text"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Full Name"
+                android:textColor="@color/app_dark_text"
+                android:textStyle="bold"/>
+            <EditText
+                android:id="@+id/editTextName"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/edit_text_background_light"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="@color/app_dark_text"
+                android:textColorHint="@color/app_light_text"
+                tools:text="Karthik Reddy"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Email"
+                android:textColor="@color/app_dark_text"
+                android:textStyle="bold"/>
+            <EditText
+                android:id="@+id/editTextEmail"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/edit_text_background_light"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="@color/app_light_text"
+                tools:text="demo@paruluniversity.ac.in"
+                android:layout_marginBottom="16dp"
+                android:focusable="false"
+                android:enabled="false"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Date of Birth"
+                android:textColor="@color/app_dark_text"
+                android:textStyle="bold"/>
+            <EditText
+                android:id="@+id/dob_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/edit_text_background_light"
+                android:hint="Select Date"
+                android:focusable="false"
+                android:clickable="true"
+                android:drawableEnd="@drawable/ic_calendar"
+                android:drawablePadding="12dp"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="@color/app_dark_text"
+                android:textColorHint="@color/app_light_text"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Major / Department"
+                android:textColor="@color/app_dark_text"
+                android:textStyle="bold"/>
+            <EditText
+                android:id="@+id/major_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/edit_text_background_light"
+                android:hint="e.g., Computer Science"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="@color/app_dark_text"
+                android:textColorHint="@color/app_light_text" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_background"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Driver Information (Optional)"
+                android:textColor="@color/app_dark_text"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Vehicle Model"
+                android:textColor="@color/app_dark_text"
+                android:textStyle="bold"/>
+            <EditText
+                android:id="@+id/editTextVehicle"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/edit_text_background_light"
+                android:hint="e.g., Maruti Swift"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="@color/app_dark_text"
+                android:textColorHint="@color/app_light_text"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="License Plate Number"
+                android:textColor="@color/app_dark_text"
+                android:textStyle="bold"/>
+            <EditText
+                android:id="@+id/editTextLicensePlate"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/edit_text_background_light"
+                android:hint="e.g., GJ 01 AB 1234"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="@color/app_dark_text"
+                android:textColorHint="@color/app_light_text" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/save_button"
+            style="@style/AppTheme.Button"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_margin="24dp"
+            android:text="Save Changes"
+            android:backgroundTint="@color/app_yellow"
+            android:textColor="@color/app_dark_text"
+            app:cornerRadius="8dp"/>
+    </LinearLayout>
+</ScrollView>

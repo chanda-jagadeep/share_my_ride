@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary App Colors -->
+    <color name="app_yellow">#FFDA44</color> <!-- Lighter, cleaner yellow for headers/accents -->
+    <color name="app_yellow_light">#FFF8E1</color> <!-- Very light yellow, for soft backgrounds -->
+
+    <!-- Text Colors (Crucial for visibility!) -->
+    <color name="app_dark_text">#212121</color> <!-- Very dark gray, almost black, for main text -->
+    <color name="app_light_text">#757575</color> <!-- Medium gray for hints, secondary text -->
+    <color name="dark_gray_text">#424242</color> <!-- Slightly lighter dark text for some elements -->
+
+    <!-- Background Colors -->
+    <color name="light_gray_background">#F0F0F0</color> <!-- General light background -->
+    <color name="white">#FFFFFF</color> <!-- Pure white -->
+    <color name="black">#000000</color> <!-- Pure black -->
+
+    <!-- Other UI related colors -->
+    <color name="light_gray_border">#E0E0E0</color> <!-- Light grey for borders, dividers -->
+
+    <!-- Material Design specific colors (if you're using them) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- Android default colors often referenced -->
+    <color name="android_white">@android:color/white</color>
+    <color name="android_black">@android:color/black</color>
+    <color name="android_transparent">@android:color/transparent</color>
+    <color name="android_darker_gray">@android:color/darker_gray</color>
+    <color name="android_holo_green_dark">@android:color/holo_green_dark</color>
+    <color name="red_error">#D32F2F</color> <!-- Standard red for errors -->>
+        <!-- Ensure other colors used like app_yellow_light, app_light_text, light_gray_border are also defined -->
+    </resources>

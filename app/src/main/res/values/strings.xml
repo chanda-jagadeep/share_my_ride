@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common UI Strings -->
+    <string name="app_name">ShareMyRide</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="submit">Submit</string>
+
+    <!-- Content Descriptions for Images/Buttons -->
+    <string name="back_button_desc">Back button</string>
+    <string name="profile_picture_desc">User profile picture</string>
+    <string name="upload_image_button_desc">Upload profile image</string>
+    <string name="ride_vehicle_icon">Vehicle type icon</string>
+    <string name="add_saved_location">Add or Edit Saved Locations</string>
+    <string name="menu_button_desc">Menu</string>
+
+
+    <!-- Navigation Header Strings -->
+    <string name="nav_header_title">User Name</string>
+    <string name="nav_header_subtitle">user@example.com</string>
+    <string name="nav_header_desc">Navigation header image</string>
+
+    <!-- Profile Activity Strings -->
+    <string name="contact_info_title">Contact Info</string>
+    <string name="email_address_label">Email Address</string>
+    <string name="phone_number_label">Phone Number</string>
+
+    <!-- Settings Activity Strings -->
+    <string name="notifications_label">Notifications</string>
+    <string name="change_password_label">Change Password</string>
+    <string name="delete_account_label">Delete Account</string>
+    <string name="terms_of_service_label">Terms of Service</string>
+    <string name="privacy_policy_label">Privacy Policy</string>
+    <string name="sign_out_label">Sign Out</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_password_reset_title">Reset Password</string>
+    <string name="dialog_delete_account_title">Delete Account</string>
+    <string name="dialog_delete_account_message">Are you sure you want to delete your account? This action cannot be undone.</string>
+    <string name="prompt_enter_registered_email">Enter your registered email</string>
+
+    <!-- Payment History Activity Strings -->
+    <string name="payment_history_title">Payment History</string>
+    <string name="total_rides_label">Total Rides</string>
+    <string name="total_spent_label">Total Spent</string>
+    <string name="fare_breakdown_label">FARE BREAKDOWN</string>
+    <string name="ride_fare_label">Ride Fare</string>
+    <string name="taxes_fees_label">Taxes &amp; Fees</string>
+    <string name="total_bill_label">Total Bill</string>
+    <string name="choose_payment_method_label">CHOOSE PAYMENT METHOD</string>
+    <string name="cash_payment_method">Cash</string>
+    <string name="login_to_see_history">Please log in to see your payment history.</string>
+    <string name="no_payment_history_found_monthly">No payment history found for this month.</string>
+    <string name="failed_to_load_history">Failed to load payment history.</string>
+    <string name="default_zero_rides">0</string>
+    <string name="default_zero_currency">₹0.00</string>
+
+    <!-- Other activity titles and labels -->
+    <string name="edit_profile_title">Edit Profile</string>
+    <string name="faq_title">FAQ</string>
+    <string name="about_us_title">About Us</string>
+    <string name="support_title">Support</string>
+    <string name="otp_verification_title">OTP Verification</string>
+    <string name="login_title">Login</string>
+    <string name="register_title">Create Account</string>
+    <string name="forgot_password_label">Forgot Password?</string>
+    <string name="send_otp_label">Send OTP</string>
+    <string name="verify_otp_label">Verify OTP</string>
+    <string name="resend_otp_label">Resend OTP</string>
+    <string name="resend_otp_timer_label">Resend OTP in %s</string>
+    <string name="welcome_title">Welcome to Share My Ride</string>
+    <string name="welcome_subtitle">Find, unlock, and ride—your smart\ncommute starts here.</string>
+    <string name="signin_button_label">Sign In</string>
+    <string name="create_account_button_label">Create Account</string>
+    <string name="full_name_label">Full Name</string>
+    <string name="email_label">Email</string>
+    <string name="phone_number_hint">Enter your phone number</string>
+    <string name="password_label">Password</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="remember_me_label">Remember Me</string>
+    <string name="find_ride_button_label">Find Ride</string>
+    <string name="arriving_in_label">Arriving in</string>
+    <string name="your_driver_is_on_the_way">YOUR DRIVER IS ON THE WAY</string>
+    <string name="driver_name_label">Driver Name</string>
+    <string name="vehicle_details_label">Vehicle Details</string>
+    <string name="reached_destination_button_label">I\'ve Reached My Destination</string>
+    <string name="searching_driver_message">Finding you a driver...</string>
+    <string name="how_was_your_trip">How was your trip?</string>
+    <string name="write_review_hint">Write a review (optional)</string>
+    <string name="submit_feedback_button">Submit Feedback</string>
+    <string name="rate_later_button">Rate Later</string>
+    <string name="please_provide_star_rating">Please provide a star rating.</string>
+    <string name="thank_you_feedback">Thank you for your feedback!</string>
+    <string name="otp_prompt_message">Please enter the 6-digit verification code sent to %s</string>
+</resources>

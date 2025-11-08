@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "630460669233",
+    "project_id": "sharemyride-4e897",
+    "storage_bucket": "sharemyride-4e897.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:630460669233:android:3173fbed90a0e1536a2410",
+        "android_client_info": {
+          "package_name": "com.example.sharemyride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjyv3OIP6kjQ_v__DqELk_n4cZSG6lDa0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

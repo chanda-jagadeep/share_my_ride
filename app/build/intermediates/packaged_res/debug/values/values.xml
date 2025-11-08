@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="android_black">@android:color/black</color>
+    <color name="android_darker_gray">@android:color/darker_gray</color>
+    <color name="android_holo_green_dark">@android:color/holo_green_dark</color>
+    <color name="android_transparent">@android:color/transparent</color>
+    <color name="android_white">@android:color/white</color>
+    <color name="app_dark_text">#212121</color>
+    <color name="app_light_text">#757575</color>
+    <color name="app_yellow">#FFDA44</color>
+    <color name="app_yellow_light">#FFF8E1</color>
+    <color name="black">#000000</color>
+    <color name="dark_gray_text">#424242</color>
+    <color name="light_gray_background">#F0F0F0</color>
+    <color name="light_gray_border">#E0E0E0</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="red_error">#D32F2F</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFF</color>
+    <string name="about_us_title">About Us</string>
+    <string name="add_saved_location">Add or Edit Saved Locations</string>
+    <string name="app_name">ShareMyRide</string>
+    <string name="arriving_in_label">Arriving in</string>
+    <string name="back_button_desc">Back button</string>
+    <string name="cancel">Cancel</string>
+    <string name="cash_payment_method">Cash</string>
+    <string name="change_password_label">Change Password</string>
+    <string name="choose_payment_method_label">CHOOSE PAYMENT METHOD</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="contact_info_title">Contact Info</string>
+    <string name="create_account_button_label">Create Account</string>
+    <string name="default_zero_currency">₹0.00</string>
+    <string name="default_zero_rides">0</string>
+    <string name="delete_account_label">Delete Account</string>
+    <string name="dialog_delete_account_message">Are you sure you want to delete your account? This action cannot be undone.</string>
+    <string name="dialog_delete_account_title">Delete Account</string>
+    <string name="dialog_password_reset_title">Reset Password</string>
+    <string name="driver_name_label">Driver Name</string>
+    <string name="edit_profile_title">Edit Profile</string>
+    <string name="email_address_label">Email Address</string>
+    <string name="email_label">Email</string>
+    <string name="failed_to_load_history">Failed to load payment history.</string>
+    <string name="faq_title">FAQ</string>
+    <string name="fare_breakdown_label">FARE BREAKDOWN</string>
+    <string name="find_ride_button_label">Find Ride</string>
+    <string name="forgot_password_label">Forgot Password?</string>
+    <string name="full_name_label">Full Name</string>
+    <string name="gcm_defaultSenderId" translatable="false">630460669233</string>
+    <string name="google_api_key" translatable="false">AIzaSyDjyv3OIP6kjQ_v__DqELk_n4cZSG6lDa0</string>
+    <string name="google_app_id" translatable="false">1:630460669233:android:3173fbed90a0e1536a2410</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDjyv3OIP6kjQ_v__DqELk_n4cZSG6lDa0</string>
+    <string name="google_storage_bucket" translatable="false">sharemyride-4e897.firebasestorage.app</string>
+    <string name="how_was_your_trip">How was your trip?</string>
+    <string name="login_title">Login</string>
+    <string name="login_to_see_history">Please log in to see your payment history.</string>
+    <string name="menu_button_desc">Menu</string>
+    <string name="nav_header_desc">Navigation header image</string>
+    <string name="nav_header_subtitle">user@example.com</string>
+    <string name="nav_header_title">User Name</string>
+    <string name="no_payment_history_found_monthly">No payment history found for this month.</string>
+    <string name="notifications_label">Notifications</string>
+    <string name="ok">OK</string>
+    <string name="otp_prompt_message">Please enter the 6-digit verification code sent to %s</string>
+    <string name="otp_verification_title">OTP Verification</string>
+    <string name="password_label">Password</string>
+    <string name="payment_history_title">Payment History</string>
+    <string name="phone_number_hint">Enter your phone number</string>
+    <string name="phone_number_label">Phone Number</string>
+    <string name="please_provide_star_rating">Please provide a star rating.</string>
+    <string name="privacy_policy_label">Privacy Policy</string>
+    <string name="profile_picture_desc">User profile picture</string>
+    <string name="project_id" translatable="false">sharemyride-4e897</string>
+    <string name="prompt_enter_registered_email">Enter your registered email</string>
+    <string name="rate_later_button">Rate Later</string>
+    <string name="reached_destination_button_label">I\'ve Reached My Destination</string>
+    <string name="register_title">Create Account</string>
+    <string name="remember_me_label">Remember Me</string>
+    <string name="resend_otp_label">Resend OTP</string>
+    <string name="resend_otp_timer_label">Resend OTP in %s</string>
+    <string name="ride_fare_label">Ride Fare</string>
+    <string name="ride_vehicle_icon">Vehicle type icon</string>
+    <string name="searching_driver_message">Finding you a driver...</string>
+    <string name="send_otp_label">Send OTP</string>
+    <string name="sign_out_label">Sign Out</string>
+    <string name="signin_button_label">Sign In</string>
+    <string name="submit">Submit</string>
+    <string name="submit_feedback_button">Submit Feedback</string>
+    <string name="support_title">Support</string>
+    <string name="taxes_fees_label">Taxes &amp; Fees</string>
+    <string name="terms_of_service_label">Terms of Service</string>
+    <string name="thank_you_feedback">Thank you for your feedback!</string>
+    <string name="total_bill_label">Total Bill</string>
+    <string name="total_rides_label">Total Rides</string>
+    <string name="total_spent_label">Total Spent</string>
+    <string name="upload_image_button_desc">Upload profile image</string>
+    <string name="vehicle_details_label">Vehicle Details</string>
+    <string name="verify_otp_label">Verify OTP</string>
+    <string name="welcome_subtitle">Find, unlock, and ride—your smart\ncommute starts here.</string>
+    <string name="welcome_title">Welcome to Share My Ride</string>
+    <string name="write_review_hint">Write a review (optional)</string>
+    <string name="your_driver_is_on_the_way">YOUR DRIVER IS ON THE WAY</string>
+    <style name="AppTheme.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">@color/app_yellow</item>
+        <item name="android:textColor">@color/app_dark_text</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">28dp</item>
+    </style>
+    <style name="AppTheme.Spinner" parent="Widget.AppCompat.Spinner.DropDown">
+        <item name="android:textColor">@color/app_dark_text</item>
+        <item name="android:backgroundTint">@color/app_dark_text</item>
+    </style>
+    <style name="AppTheme.TextButton" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/app_dark_text</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/light_gray_background</item>
+        <item name="android:layout_marginStart">16dp</item>
+        <item name="android:layout_marginEnd">16dp</item>
+    </style>
+    <style name="MaterialAlertDialog.App.Body.Text" parent="MaterialAlertDialog.MaterialComponents.Body.Text">
+        <item name="android:textColor">@color/app_light_text</item>
+    </style>
+    <style name="MaterialAlertDialog.App.Title.Text" parent="MaterialAlertDialog.MaterialComponents.Title.Text">
+        <item name="android:textColor">@color/app_dark_text</item>
+    </style>
+    <style name="SettingsItem" parent="Widget.AppCompat.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:drawableEnd">@drawable/ic_arrow_forward</item>
+        <item name="android:drawableTint">@color/app_light_text</item>
+        <item name="android:textColor">@color/app_dark_text</item>
+    </style>
+    <style name="Theme.ShareMyRide" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/app_yellow</item>
+        <item name="colorPrimaryVariant">@color/app_yellow</item>
+        <item name="colorOnPrimary">@color/app_dark_text</item>
+        <item name="colorSecondary">@color/app_yellow</item>
+        <item name="colorOnSecondary">@color/app_dark_text</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <item name="android:windowBackground">@color/light_gray_background</item>
+    </style>
+    <style name="Theme.ShareMyRide.Splash" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/app_yellow</item>
+        <item name="android:statusBarColor">@color/app_yellow</item>
+    </style>
+    <style name="ThemeOverlay.App.MaterialAlertDialog" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="colorPrimary">@color/app_yellow</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/app_dark_text</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/MaterialAlertDialog.App.Title.Text</item>
+        <item name="materialAlertDialogBodyTextStyle">@style/MaterialAlertDialog.App.Body.Text</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.App.Button.Dialog</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.App.Button.Dialog</item>
+    </style>
+    <style name="Widget.App.Button.Dialog" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/app_dark_text</item>
+    </style>
+</resources>
